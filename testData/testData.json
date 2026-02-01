@@ -1,0 +1,7 @@
+{
+  "baseUrl": "https://gruppenplatz.healthycloud.de/HC_GP_Public_Pages/",
+  "cities": {
+    "valid": "Lippstadt",
+    "invalid": "XyzNotARealCity"
+  }
+}
